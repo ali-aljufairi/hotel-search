@@ -1,0 +1,11 @@
+{
+  "name": "hotel-search",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "description": "API-backed hotel search around stations/places using Amadeus + Nominatim",
+  "scripts": {
+    "search": "node hotel-search.mjs",
+    "example:mito": "node hotel-search.mjs --place 'Katsuta Station, Ibaraki, Japan' --check-in 2026-03-21 --check-out 2026-03-22 --adults 2 --radius-km 5 --max-price 12000 --currency JPY"
+  }
+}
