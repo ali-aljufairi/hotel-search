@@ -1,6 +1,6 @@
 # hotel-search
 
-Small CLI for finding hotel prices and room offers the sane way:
+Search for hotel offers near a station or place. The CLI performs four steps.
 
 - geocode a place/station with Nominatim
 - fetch nearby hotels from Amadeus Hotel List API
@@ -15,14 +15,13 @@ Small CLI for finding hotel prices and room offers the sane way:
 
 ## Usage
 
+Run from the repository root with Node.js 20 or newer. Replace the example dates with future travel dates.
+
 ```bash
-cd hotel-search
-cp .env.example .env
-# edit .env
 npm run search -- \
   --place "Katsuta Station, Ibaraki, Japan" \
-  --check-in 2026-03-21 \
-  --check-out 2026-03-22 \
+  --check-in 2027-03-21 \
+  --check-out 2027-03-22 \
   --adults 2 \
   --radius-km 5 \
   --max-price 12000 \
@@ -41,7 +40,6 @@ npm run search -- \
 - `--limit 10`
 - `--json`
 
-## Notes
+## Coverage
 
-- Amadeus coverage is good, but not identical to Booking/Agoda consumer inventory.
-- This is the right API-first foundation. If you want later, add a browser fallback for Booking/Google Hotels price verification.
+The default endpoint is the Amadeus test environment. Its sample inventory and prices can differ from live offers. Other booking sites may show different hotels or rates.
